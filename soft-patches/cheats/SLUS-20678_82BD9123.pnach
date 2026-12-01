@@ -1,0 +1,196 @@
+gametitle=Unlimited SaGa (USA) (SLUS-20678)
+
+[Blacksmith - Rare material success]
+description=Always passes the rare material check.
+patch=1,EE,0041B951,extended,00000001
+
+[Blacksmith - Wep./Acc. Elemental arts addition]
+description=Always passes 2nd slot elemental mutation checks.
+patch=1,EE,0041C1B0,extended,00000001
+
+[Blacksmith - Shields Elemental arts addition]
+description=Always passes 4th slot elemental mutation checks.
+patch=1,EE,0041C1C7,extended,00000001
+
+[Blacksmith - Always Unlock one additional slot]
+description=Adds one unlocked ability slot per smithing operation, capped at four.
+patch=1,EE,2041C183,extended,44017E8C
+
+[Growth Panel - Base B 80]
+description=Sets the shared Growth Panel base to 80, avreage lv4 Panels.
+patch=1,EE,204347C0,extended,000A210A
+patch=1,EE,204347C4,extended,00005034
+patch=1,EE,204347C8,extended,D6F40200
+patch=1,EE,204347CC,extended,00000001
+patch=1,EE,10401CFA,extended,000047C0
+patch=1,EE,10401CFC,extended,00000003
+
+[Growth Panel - Base B 99 (Do not use with previous)]
+description=Sets the shared Growth Panel base to 99, , avreage lv5 Panels.
+patch=1,EE,204347C0,extended,000A210A
+patch=1,EE,204347C4,extended,00006334
+patch=1,EE,204347C8,extended,D6F40200
+patch=1,EE,204347CC,extended,00000001
+patch=1,EE,10401CFA,extended,000047C0
+patch=1,EE,10401CFC,extended,00000003
+
+[Growth Panel - Quarter Gate to Half]
+description=Changes quarter-nested action-table gates from 1 in 4 to 1 in 2 for all affected panels.
+patch=1,EE,0041DD24,extended,00000002
+
+[Growth Panel - Sixteenth Gate to Quarter]
+description=Changes sixteenth-nested action-table gates from 1 in 16 to 1 in 4 for all affected panels.
+patch=1,EE,0041DD4F,extended,00000004
+
+[Growth Panel - Open Both Nested Gates]
+description=Changes both gated nested rolls to always proceed for all affected panels.
+patch=1,EE,0041DD24,extended,00000001
+patch=1,EE,0041DD4F,extended,00000002
+
+[Treasure Slime - Always Tablet]
+description=C4-C6: passes loot gate, 50 percent first route and guaranteed second route.
+patch=1,EE,D08923BA,extended,080001E0
+patch=1,EE,D08923B8,extended,07000000
+patch=1,EE,D087E619,extended,063100C3
+patch=1,EE,D087E619,extended,052100C7
+patch=1,EE,D1E56BB0,extended,04001011
+patch=1,EE,D1E56BBC,extended,03003012
+patch=1,EE,01E56BB6,extended,00000000
+patch=1,EE,01E56BBE,extended,00000002
+patch=1,EE,01E56C6D,extended,00000001
+
+[Treasure Slime - Higher Tablet Levels (Requires Always Tablet)]
+description=Requires Always Tablet: first route Lv4 and second route Lv2-3.
+patch=1,EE,D08923BA,extended,230001E0
+patch=1,EE,D08923B8,extended,22000000
+patch=1,EE,D087E619,extended,213100C3
+patch=1,EE,D087E619,extended,202100C7
+patch=1,EE,D1E56BB0,extended,1F001011
+patch=1,EE,D1E56BBC,extended,1E003012
+patch=1,EE,D1E56BB6,extended,1D010000
+patch=1,EE,D1E56BBE,extended,1C010002
+patch=1,EE,D1E56C6D,extended,1B010001
+patch=1,EE,01E56C1A,extended,00000082
+patch=1,EE,01E56C1B,extended,0000006C
+patch=1,EE,01E56C1C,extended,00000005
+patch=1,EE,01E56C1D,extended,00000000
+patch=1,EE,01E56C62,extended,0000000A
+patch=1,EE,01E56C63,extended,00000000
+patch=1,EE,01E56C64,extended,00000000
+patch=1,EE,01E56C65,extended,00000000
+patch=1,EE,01E56C66,extended,00000034
+patch=1,EE,01E56C67,extended,0000004E
+patch=1,EE,01E56C68,extended,00000000
+patch=1,EE,01E56C69,extended,00000000
+patch=1,EE,01E56C6A,extended,00000000
+patch=1,EE,01E56C82,extended,0000000A
+patch=1,EE,01E56C83,extended,00000000
+patch=1,EE,01E56C84,extended,00000000
+patch=1,EE,01E56C85,extended,00000000
+patch=1,EE,01E56C86,extended,00000034
+patch=1,EE,01E56C87,extended,000000FF
+patch=1,EE,01E56C88,extended,00000000
+patch=1,EE,01E56C89,extended,00000000
+patch=1,EE,01E56C8A,extended,00000000
+patch=1,EE,01E56C8B,extended,00000002
+patch=1,EE,01E56C8C,extended,000000A3
+patch=1,EE,01E56C8D,extended,0000006C
+patch=1,EE,01E56C8E,extended,00000005
+patch=1,EE,01E56C8F,extended,00000000
+
+[Magic Tablet - One Selection Learns One Spell (Experimental)]
+description=Experimental: makes the normal learning award 255.
+patch=1,EE,D08923BA,extended,050001E0
+patch=1,EE,D08923B8,extended,04000000
+patch=1,EE,D1E55F04,extended,03000C11
+patch=1,EE,D1E55F12,extended,02000A00
+patch=1,EE,01E55F0A,extended,00000000
+patch=1,EE,01E55F18,extended,000000FF
+
+[Pharr - Set Max LP to 18 in an Existing Save]
+description=Updates Pharr in an existing save. Enable before a fresh battle and save in-game to keep 18 max LP.
+// Character Balance in the ISO sets max LP when a new character record is created.
+// The current LP byte stays untouched. Disable the cheat after saving if you only want a one-time update.
+patch=1,EE,00874FD6,extended,00000012
+
+[Treasure Slime Drops - Experimental]
+description=Green Dragon Scale and Red Copper Gun on a double miss. Yellow always uses the first tablet route.
+// SLUS-20678 / 82BD9123. C4, C5, C6 at the verified mes_255 placement.
+// Green and Red use 1/2 for the first tablet, then 1/8 on a miss.
+// Disable Always Tablet and Higher Tablet Levels. One free inventory slot for items, or one free reward slot for tablets.
+// Reload from a regular save when switching slime options.
+// Payload moved to free mes_255 space for compatibility with the ISO battle UI.
+patch=1,EE,D08923B8,extended,49000000
+patch=1,EE,D08923BA,extended,480001E0
+patch=1,EE,D08923BC,extended,47002800
+patch=1,EE,D08923BE,extended,460001E6
+patch=1,EE,D087E619,extended,453100C3
+patch=1,EE,D087E619,extended,442100C7
+patch=1,EE,D1E00000,extended,43000001
+patch=1,EE,D1E00002,extended,42000000
+patch=1,EE,D1E00004,extended,41009800
+patch=1,EE,D1E00006,extended,40000004
+patch=1,EE,D1E56BB0,extended,3F001011
+patch=1,EE,D1E56BBC,extended,3E003012
+patch=1,EE,D1E56BBE,extended,3D000008
+patch=1,EE,D1E56BC2,extended,3C001813
+patch=1,EE,D1E56C6B,extended,3B003012
+patch=1,EE,D1E56C6D,extended,3A000008
+patch=1,EE,D1E56C9D,extended,39004003
+patch=1,EE,D1E56C9F,extended,38000572
+patch=1,EE,D1E56CA1,extended,37000100
+patch=1,EE,D1E62700,extended,36000000
+patch=1,EE,D1E627BE,extended,35000000
+patch=1,EE,01E56BB6,extended,00000000
+patch=1,EE,21E56BBC,extended,06279702
+patch=1,EE,01E56BC0,extended,00000000
+patch=1,EE,11E56C9E,extended,00002700
+patch=1,EE,11E56CA0,extended,00000006
+patch=1,EE,21E62700,extended,D0490011
+patch=1,EE,21E62704,extended,00C43400
+patch=1,EE,21E62708,extended,49060000
+patch=1,EE,21E6270C,extended,03000627
+patch=1,EE,21E62710,extended,20000044
+patch=1,EE,21E62714,extended,00701011
+patch=1,EE,21E62718,extended,00013C00
+patch=1,EE,21E6271C,extended,30110000
+patch=1,EE,21E62720,extended,005FF00A
+patch=1,EE,21E62724,extended,FFFFFE3C
+patch=1,EE,21E62728,extended,5FF40A04
+patch=1,EE,21E6272C,extended,01183C00
+patch=1,EE,21E62730,extended,F80A0117
+patch=1,EE,21E62734,extended,FF3C005F
+patch=1,EE,21E62738,extended,0AFFFFFF
+patch=1,EE,21E6273C,extended,3C005FFC
+patch=1,EE,21E62740,extended,F800FF00
+patch=1,EE,21E62744,extended,05725602
+patch=1,EE,21E62748,extended,49001100
+patch=1,EE,21E6274C,extended,C53400D0
+patch=1,EE,21E62750,extended,06000000
+patch=1,EE,21E62754,extended,00062792
+patch=1,EE,21E62758,extended,00004403
+patch=1,EE,21E6275C,extended,70101120
+patch=1,EE,21E62760,extended,013C0000
+patch=1,EE,21E62764,extended,11000000
+patch=1,EE,21E62768,extended,5FF00A30
+patch=1,EE,21E6276C,extended,FFFE3C00
+patch=1,EE,21E62770,extended,F40A05FF
+patch=1,EE,21E62774,extended,283C005F
+patch=1,EE,21E62778,extended,0A013017
+patch=1,EE,21E6277C,extended,3C005FF8
+patch=1,EE,21E62780,extended,FFFFFF78
+patch=1,EE,21E62784,extended,005FFC0A
+patch=1,EE,21E62788,extended,00FF003C
+patch=1,EE,21E6278C,extended,725602F8
+patch=1,EE,21E62790,extended,40020005
+patch=1,EE,21E62794,extended,11000572
+patch=1,EE,21E62798,extended,00D04900
+patch=1,EE,21E6279C,extended,0000C634
+patch=1,EE,21E627A0,extended,27B30600
+patch=1,EE,21E627A4,extended,30120006
+patch=1,EE,21E627A8,extended,00000001
+patch=1,EE,21E627AC,extended,A3021813
+patch=1,EE,21E627B0,extended,1200056C
+patch=1,EE,21E627B4,extended,00000230
+patch=1,EE,21E627B8,extended,02181300
+patch=1,EE,21E627BC,extended,00056BC4
