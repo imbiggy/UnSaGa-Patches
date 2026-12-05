@@ -1,28 +1,34 @@
-# Unlimited SaGa Patches & Mods v1.2
+# Unlimited SaGa Patches & Mods v1.2.1
 
-Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa* (`SLUS-20678`, PCSX2 CRC `82BD9123`). Public release v1.2 includes the v1.2 Windows ISO patcher with selectable Battle Status and the optional PNACH companion.
+Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa* (`SLUS-20678`, PCSX2 CRC `82BD9123`). Public release v1.2.1 includes the Windows ISO patcher with unified Battle UI and the optional PNACH companion.
 
 | Download | Includes |
 | --- | --- |
-| [Hard patches (v1.2 ISO patcher)](https://github.com/imbiggy/UnSaGa-Patches/raw/refs/heads/main/hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.zip) | Windows x64 executable, guide, and source. Select Battle Status in the ISO selector to enable its additional battle features. |
+| [Hard patches (v1.2.1 ISO patcher)](https://github.com/imbiggy/UnSaGa-Patches/raw/refs/heads/main/hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.1.zip) | Windows x64 executable, guide, and source. Enable Battle UI to select all battle information and status features together. |
 | [Soft patches and cheats (v0.9.9.2 companion)](https://github.com/imbiggy/UnSaGa-Patches/raw/refs/heads/main/soft-patches/Unlimited-SaGa-PNACH-Companion-v0.9.9.2.zip) | Optional PCSX2 PNACHs from the earlier build. Read the compatibility notes below when using the new ISO patcher. |
 
-## What’s new in the v1.2 patcher
+## What's new in v1.2.1 (hotfix)
+
+- **Battle UI and Battle Status are now a single checkbox.** Enemy stats, reel info, expanded battle detail pages, buff/debuff arrows, and negative-panel warnings are enabled or removed as one bundle.
+- No game-code or gameplay changes from v1.2. The patcher retains 128 selectable configurations and recognizes the previous split battle configurations for reversible upgrades.
+- On supported earlier ISOs, any enabled Monster HP/LP, Battle Reel Info, or Battle Status option checks **Battle UI** automatically. Applying upgrades a partial selection to the full bundle; clearing the checkbox removes all three features. Review the detected selections before applying.
+
+## Included v1.2 changes
 
 - Biggy’s Boompile moves to the upper-right hill in Wanda.
-- Thaao’s Vaftom scrapyard has updated greetings.
-- Leaving town opens the world map fully zoomed out with **Adventure UI / Weight Indicator** enabled.
-- Buff and debuff arrows stay clear of HP/LP when the battle information window is open.
+- Thaao’s Vaftom scrapyard now greets visitors with “Hello, friends! Watcha Need?” and farewells them with “Have a good one!”
+- Leaving town opens the world map fully zoomed out with **Adventure UI / Weight Indicator** enabled. Normal Zoom In / Zoom Out controls remain available.
+- Buff and debuff arrows move to the left edge of each portrait below the Participants HP/LP readouts; weapon-selection arrow positions remain unchanged.
 
 ## Included features
 
 - **Battle UI.** Enemy HP, LP, rank, and estimated delay during target selection. Undiscovered enemy stats remain hidden. Above the reel, see the queued action, intended target, and pending delay.
-- **Battle Status.** Square opens contextual Action, Status, and Battlefield info pages. R1 cycles the available pages. The Action page shows spell or targeting descriptions, the Status page separates effects with commas, and the Battlefield page lists elemental affinities. Green up and red down arrows can appear together beside ally portraits. Enemy targeting can show Phobia or Pacifist warnings. The Info bar and full R1 icon have updated positioning.
+- **Battle UI — Status and action help.** Square opens contextual Action, Status, and Battlefield info pages. R1 cycles the available pages. The Action page shows spell or targeting descriptions, the Status page separates effects with commas, and the Battlefield page lists elemental affinities. Green up and red down arrows can appear together beside ally portraits. Enemy targeting can show Phobia or Pacifist warnings. The Info bar and full R1 icon have updated positioning.
 - **Adventure UI / Weight Indicator.** Press Square on the adventure map for the projected Growth Panel Baseline and its live monster, treasure, and battle contributions. Adventure Skill displays monster family and rank with discovery gating. Equipment shows loadout weight and martial art weight classes.
 - **Scrapyards.** Thaao’s Scrapyard in Vaftom and Biggy’s Boompile in Wanda allow equipment scrapping and armor construction, subject to their existing town restrictions.
 - **Renames.** Marcasite becomes Malachite. All 40 Bestial equipment names use the updated prefixes: Shucho (Carnelian), Koryu (Topaz), Byakko (Opal), Genbu (Jet), and Soryu (Lazuli). The names apply across Dagger, Sword, Axe, Staff, Spear, Armlet, Shield, and Mail. Gun names, balance adjustments, and the Copper Gun chest fix remain selectable.
 
-Battle Status is an optional selector group. The v1.2 patcher supports direct upgrades from v1.1 and supported earlier ISO builds.
+The v1.2.1 patcher supports direct upgrades from v1.2, v1.1, and supported earlier ISO builds, including v1.0.10. Battle Status is included in Battle UI rather than a separate selection.
 
 ## Hard patches
 
@@ -33,9 +39,8 @@ Battle Status is an optional selector group. The v1.2 patcher supports direct up
 
 | Selector option | What it changes |
 | --- | --- |
-| **Battle UI** | Enemy stats, estimated delay, queued action and target, and battle control reminders. |
+| **Battle UI** | Enemy stats, rank, estimated delay, queued action and target, control reminders, Action/Status/Battlefield pages, spells, buff and debuff arrows, and negative-panel warnings. |
 | **Adventure UI / Weight Indicator** | Adventure controls, equipment weight, and Punch, Kick, and Throw classes. Also includes adventure monster info and the Square Info Baseline tracker. |
-| **Battle Status** | Adds battle detail pages, buff and debuff arrows, spell descriptions, and negative-panel warnings. Enable **Battle UI** alongside it for the full layout. |
 | **Weapon Balance** and **Character Balance** | Bilqis and Roadster weapon power, Pharr’s starting maximum LP, and Mordeus’s combat body weight. |
 | **Copper Gun Drops** | Restores Copper Guns with Shoot and 40 durability to newly generated field chests. |
 | **Renames** | Updates item, equipment, gun, and menu names. |
@@ -70,6 +75,6 @@ The companion includes Chronos Delta and optional blacksmith, Growth Panel, Trea
 
 ## Earlier versions
 
-[Public v1.1 release](https://github.com/imbiggy/UnSaGa-Patches/releases/tag/v1.1) · [v1.0.2 PNACH-only pack](https://github.com/imbiggy/UnSaGa-Patches/tree/4b262594f73b4a2f7987bc93f55557ce1f488d28).
+[v1.2 patcher archive](hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.zip) · [Public v1.1 release](https://github.com/imbiggy/UnSaGa-Patches/releases/tag/v1.1) · [v1.0.2 PNACH-only pack](https://github.com/imbiggy/UnSaGa-Patches/tree/4b262594f73b4a2f7987bc93f55557ce1f488d28).
 
 Fan project by Biggy (`im_biggy`).
