@@ -1,13 +1,20 @@
 # Unlimited SaGa Patches & Mods v1.2
 
-Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa* (`SLUS-20678`, PCSX2 CRC `82BD9123`). Public release v1.2 includes the v1.1 Windows ISO patcher with selectable Battle Status and the optional PNACH companion.
+Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa* (`SLUS-20678`, PCSX2 CRC `82BD9123`). Public release v1.2 includes the v1.2 Windows ISO patcher with selectable Battle Status and the optional PNACH companion.
 
 | Download | Includes |
 | --- | --- |
-| [Hard patches (v1.1 ISO patcher)](https://github.com/imbiggy/UnSaGa-Patches/raw/refs/heads/main/hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.1.zip) | Windows x64 executable, guide, and source. Select Battle Status in the ISO selector to enable its additional battle features. |
+| [Hard patches (v1.2 ISO patcher)](https://github.com/imbiggy/UnSaGa-Patches/raw/refs/heads/main/hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.zip) | Windows x64 executable, guide, and source. Select Battle Status in the ISO selector to enable its additional battle features. |
 | [Soft patches and cheats (v0.9.9.2 companion)](https://github.com/imbiggy/UnSaGa-Patches/raw/refs/heads/main/soft-patches/Unlimited-SaGa-PNACH-Companion-v0.9.9.2.zip) | Optional PCSX2 PNACHs from the earlier build. Read the compatibility notes below when using the new ISO patcher. |
 
-## What’s new in v1.2
+## What’s new in the v1.2 patcher
+
+- Biggy’s Boompile moves to the upper-right hill in Wanda.
+- Thaao’s Vaftom scrapyard has updated greetings.
+- Leaving town opens the world map fully zoomed out with **Adventure UI / Weight Indicator** enabled.
+- Buff and debuff arrows stay clear of HP/LP when the battle information window is open.
+
+## Included features
 
 - **Battle UI.** Enemy HP, LP, rank, and estimated delay during target selection. Undiscovered enemy stats remain hidden. Above the reel, see the queued action, intended target, and pending delay.
 - **Battle Status.** Square opens contextual Action, Status, and Battlefield info pages. R1 cycles the available pages. The Action page shows spell or targeting descriptions, the Status page separates effects with commas, and the Battlefield page lists elemental affinities. Green up and red down arrows can appear together beside ally portraits. Enemy targeting can show Phobia or Pacifist warnings. The Info bar and full R1 icon have updated positioning.
@@ -15,7 +22,7 @@ Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa
 - **Scrapyards.** Thaao’s Scrapyard in Vaftom and Biggy’s Boompile in Wanda allow equipment scrapping and armor construction, subject to their existing town restrictions.
 - **Renames.** Marcasite becomes Malachite. All 40 Bestial equipment names use the updated prefixes: Shucho (Carnelian), Koryu (Topaz), Byakko (Opal), Genbu (Jet), and Soryu (Lazuli). The names apply across Dagger, Sword, Axe, Staff, Spear, Armlet, Shield, and Mail. Gun names, balance adjustments, and the Copper Gun chest fix remain selectable.
 
-Battle Status is an optional selector group in this v1.1 build, which can upgrade supported earlier ISO versions, including the v1.0.10 beta.
+Battle Status is an optional selector group. The v1.2 patcher supports direct upgrades from v1.1 and supported earlier ISO builds.
 
 ## Hard patches
 
