@@ -7,6 +7,10 @@ Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa
 | [Hard patches (v1.2.1 ISO patcher)](https://github.com/imbiggy/UnSaGa-Patches/raw/refs/heads/main/hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.1.zip) | Windows x64 executable, guide, and source. Enable Battle UI to select all battle information and status features together. |
 | [Soft patches and cheats (v0.9.9.2 companion)](https://github.com/imbiggy/UnSaGa-Patches/raw/refs/heads/main/soft-patches/Unlimited-SaGa-PNACH-Companion-v0.9.9.2.zip) | Optional PCSX2 PNACHs from the earlier build. Read the compatibility notes below when using the new ISO patcher. |
 
+## Experimental side patches
+
+- **[Make Guns Fun — Beta (test build v7)](beta/Make-Guns-Fun/README.md)** — a separate experimental PCSX2 PNACH with branching gun crafting, elemental ammunition and status effects. [Download v7](beta/Make-Guns-Fun/Make_Guns_Fun_Status_Overhaul_Test-v7.zip). Please test on a separate stock NA ISO and share feedback; this beta is not part of the stable v1.2.1 release.
+
 ## What's new in v1.2.1 (hotfix)
 
 - **Battle UI and Battle Status are now a single checkbox.** Enemy stats, reel info, expanded battle detail pages, buff/debuff arrows, and negative-panel warnings are enabled or removed as one bundle.
