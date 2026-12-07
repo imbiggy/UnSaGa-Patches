@@ -29,7 +29,7 @@ To return to the stable setup, disable the beta and restore your original PNACH 
 
 ## Feedback wanted!
 
-I'd love to hear how the guns feel in a real playthrough. Please [open a GitHub issue](https://github.com/imbiggy/UnSaGa-Patches/issues/new) or leave feedback on the beta release.
+I'd love to hear how the guns feel in a real playthrough. Please [share your feedback in the dedicated beta playtest thread](https://github.com/imbiggy/UnSaGa-Patches/issues/1).
 
 - Do the crafting recipes, previews and resulting gun stats and abilities match the chart?
 - Do elemental/status attacks and enemy resistance behave as expected?
