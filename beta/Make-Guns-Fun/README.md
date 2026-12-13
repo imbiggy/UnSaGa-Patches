@@ -22,7 +22,7 @@ Every gun retains Shoot. Specialist ammo uses SKL-based damage and native status
 1. Close PCSX2. Back up your normal memory-card save and existing `patches/SLUS-20678_82BD9123.pnach`.
 2. Use a separate stock NA ISO for the beta. Extract the ZIP into the PCSX2 data directory so its `patches/SLUS-20678_82BD9123.pnach` is in the correct Patches folder. The ZIP uses the same filename as the regular patch file; keep a backup so you can switch back.
 3. Open the game's Properties → Patches and enable **Make Guns Fun - Status Effect Overhaul (Test)**. Leave the unrelated **Chronos Delta - Member Reward** and **Magic Tablets - Norff Purify Menu Test** toggles disabled for isolated testing.
-4. Disable other gun crafting/animation patches and overlapping Battle UI patches. Do not combine this beta with the main hard-patch ISO or PNACH companion until compatibility is confirmed.
+4. Disable other gun crafting and animation PNACHs. For isolated beta feedback, use the stock NA ISO and the v7 beta PNACH on its own. The [v2.0 ISO patcher](../../README.md) includes the fix for the equipment-screen freeze seen with Helper Text and v7.
 5. Cold boot the game and load a regular in-game memory-card save. Do not load an old save state after changing patches. Use a separate test save for experimental equipment.
 
 To return to the stable setup, disable the beta and restore your original PNACH and pre-beta save.

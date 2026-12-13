@@ -1,28 +1,20 @@
-# Unlimited SaGa Patches & Mods v1.2.1
+# Unlimited SaGa Patches & Mods v2.0
 
-Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa* (`SLUS-20678`, PCSX2 CRC `82BD9123`). Public release v1.2.1 includes the Windows ISO patcher with unified Battle UI and the optional PNACH companion.
+Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa* (`SLUS-20678`, PCSX2 CRC `82BD9123`). The Windows ISO patcher lets you choose which patch groups to apply. Optional PNACH files supply additional PCSX2 patches and cheats.
 
 | Download | Includes |
 | --- | --- |
-| [Hard patches (v1.2.1 ISO patcher)](https://github.com/imbiggy/UnSaGa-Patches/raw/refs/heads/main/hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.1.zip) | Windows x64 executable, guide, and source. Enable Battle UI to select all battle information and status features together. |
-| [Soft patches and cheats (v0.9.9.2 companion)](https://github.com/imbiggy/UnSaGa-Patches/raw/refs/heads/main/soft-patches/Unlimited-SaGa-PNACH-Companion-v0.9.9.2.zip) | Optional PCSX2 PNACHs from the earlier build. Read the compatibility notes below when using the new ISO patcher. |
+| [v2.0 Windows ISO patcher](https://raw.githubusercontent.com/imbiggy/UnSaGa-Patches/main/hard-patches/Unlimited-SaGa-Patches-and-Mods-v2.0.zip) | Patcher, README, and the three files needed to rebuild it. |
+| [PCSX2 PNACH companion v0.9.9.2](https://raw.githubusercontent.com/imbiggy/UnSaGa-Patches/main/soft-patches/Unlimited-SaGa-PNACH-Companion-v0.9.9.2.zip) | Optional soft patches and cheats. See the compatibility notes below. |
+| [Make Guns Fun v7 beta](beta/Make-Guns-Fun/README.md) | Experimental gun crafting and specialist ammunition. |
 
-## Experimental side patches
+## What's new since v1.2.1
 
-- **[Make Guns Fun — Beta (test build v7)](beta/Make-Guns-Fun/README.md)** — a separate experimental PCSX2 PNACH with branching gun crafting, elemental ammunition and status effects. [Download v7](beta/Make-Guns-Fun/Make_Guns_Fun_Status_Overhaul_Test-v7.zip). Please test on a separate stock NA ISO and share feedback; this beta is not part of the stable v1.2.1 release.
-
-## What's new in v1.2.1 (hotfix)
-
-- **Battle UI and Battle Status are now a single checkbox.** Enemy stats, reel info, expanded battle detail pages, buff/debuff arrows, and negative-panel warnings are enabled or removed as one bundle.
-- No game-code or gameplay changes from v1.2. The patcher retains 128 selectable configurations and recognizes the previous split battle configurations for reversible upgrades.
-- On supported earlier ISOs, any enabled Monster HP/LP, Battle Reel Info, or Battle Status option checks **Battle UI** automatically. Applying upgrades a partial selection to the full bundle; clearing the checkbox removes all three features. Review the detected selections before applying.
-
-## Included v1.2 changes
-
-- Biggy’s Boompile moves to the upper-right hill in Wanda.
-- Thaao’s Vaftom scrapyard now greets visitors with “Hello, friends! Watcha Need?” and farewells them with “Have a good one!”
-- Leaving town opens the world map fully zoomed out with **Adventure UI / Weight Indicator** enabled. Normal Zoom In / Zoom Out controls remain available.
-- Buff and debuff arrows move to the left edge of each portrait below the Participants HP/LP readouts; weapon-selection arrow positions remain unchanged.
+- **Weapons Balance** groups the Bilqis and Roadster adjustments with revised Sword and Staff crafting abilities. Staff Block reaches a 36% base rate with the option enabled.
+- **Helper Text** rewrites all 232 named player Art descriptions and updates equipment ability and Growth Panel help. In Adventure **Status → Ability Help**, use **L2/R2** to reach the Party and Enemy Status Effects pages.
+- With **Battle UI** and **Helper Text** checked, Battle Action Help and the ally-target preview show the updated spell descriptions. The compact Battle Status view lists individual stat changes, such as `ST-` and `FI+`. An ellipsis indicates more entries in the full Status page.
+- The patcher includes the equipment-screen compatibility fix for **Make Guns Fun v7**.
+- v2.0 uses the same ISO changes as v1.4.6. The patcher recognizes all 256 current configurations, so an ISO already patched with v1.4.6 is ready to play.
 
 ## Included features
 
@@ -32,7 +24,7 @@ Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa
 - **Scrapyards.** Thaao’s Scrapyard in Vaftom and Biggy’s Boompile in Wanda allow equipment scrapping and armor construction, subject to their existing town restrictions.
 - **Renames.** Marcasite becomes Malachite. All 40 Bestial equipment names use the updated prefixes: Shucho (Carnelian), Koryu (Topaz), Byakko (Opal), Genbu (Jet), and Soryu (Lazuli). The names apply across Dagger, Sword, Axe, Staff, Spear, Armlet, Shield, and Mail. Gun names, balance adjustments, and the Copper Gun chest fix remain selectable.
 
-The v1.2.1 patcher supports direct upgrades from v1.2, v1.1, and supported earlier ISO builds, including v1.0.10. Battle Status is included in Battle UI rather than a separate selection.
+The v2.0 patcher supports stock NA ISOs and verified earlier patch configurations. The Battle UI checkbox includes Battle Status.
 
 ## Hard patches
 
@@ -45,7 +37,9 @@ The v1.2.1 patcher supports direct upgrades from v1.2, v1.1, and supported earli
 | --- | --- |
 | **Battle UI** | Enemy stats, rank, estimated delay, queued action and target, control reminders, Action/Status/Battlefield pages, spells, buff and debuff arrows, and negative-panel warnings. |
 | **Adventure UI / Weight Indicator** | Adventure controls, equipment weight, and Punch, Kick, and Throw classes. Also includes adventure monster info and the Square Info Baseline tracker. |
-| **Weapon Balance** and **Character Balance** | Bilqis and Roadster weapon power, Pharr’s starting maximum LP, and Mordeus’s combat body weight. |
+| **Weapons Balance** | Bilqis and Roadster weapon power, Sword and Staff ability templates, and the Staff Block rate. |
+| **Character Balance** | Pharr’s starting maximum LP and Mordeus’s combat body weight. |
+| **Helper Text** | Rewritten Art, equipment ability, and Growth Panel help, plus the two Status Effects pages. |
 | **Copper Gun Drops** | Restores Copper Guns with Shoot and 40 durability to newly generated field chests. |
 | **Renames** | Updates item, equipment, gun, and menu names. |
 | **Scrapyards (Vaftom / Wanda)** | Adds one workshop in each town. |
@@ -73,12 +67,12 @@ The companion includes Chronos Delta and optional blacksmith, Growth Panel, Trea
 >
 > Use **Open Both Nested Gates** by itself or use either or both of the milder gate options. Choose at most one Base B override. Leave them both off for the normal Base B value.
 >
-> Keep the separate **Make Guns Fun** crafting and animation test PNACH files out of this setup. They overlap the Battle UI scripts.
+> Use the documented [Make Guns Fun v7 beta](beta/Make-Guns-Fun/README.md) for playtesting. Earlier gun crafting and animation test PNACHs can overlap Battle UI scripts.
 
 **Treasure Slime Drops - Experimental** can award Dragon Scale from Green and a Copper Gun from Red if both tablet rolls miss. Yellow uses the first tablet route. Keep a free inventory slot for items or a free reward slot for tablets. The hard patch’s Copper Gun option covers newly generated field chests.
 
 ## Earlier versions
 
-[v1.2 patcher archive](hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.zip) · [Public v1.1 release](https://github.com/imbiggy/UnSaGa-Patches/releases/tag/v1.1) · [v1.0.2 PNACH-only pack](https://github.com/imbiggy/UnSaGa-Patches/tree/4b262594f73b4a2f7987bc93f55557ce1f488d28).
+[v1.2.1 patcher archive](hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.1.zip) · [v1.2 patcher archive](hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.zip) · [Public v1.1 release](https://github.com/imbiggy/UnSaGa-Patches/releases/tag/v1.1) · [v1.0.2 PNACH-only pack](https://github.com/imbiggy/UnSaGa-Patches/tree/4b262594f73b4a2f7987bc93f55557ce1f488d28).
 
 Fan project by Biggy (`im_biggy`).
