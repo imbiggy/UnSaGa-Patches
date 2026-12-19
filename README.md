@@ -1,12 +1,23 @@
-# Unlimited SaGa Patches & Mods v2.0
+# Unlimited SaGa Patches & Mods v2.0.14
 
 Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa* (`SLUS-20678`, PCSX2 CRC `82BD9123`). The Windows ISO patcher lets you choose which patch groups to apply. Optional PNACH files supply additional PCSX2 patches and cheats.
 
 | Download | Includes |
 | --- | --- |
-| [v2.0 Windows ISO patcher](https://raw.githubusercontent.com/imbiggy/UnSaGa-Patches/main/hard-patches/Unlimited-SaGa-Patches-and-Mods-v2.0.zip) | Patcher, README, and the three files needed to rebuild it. |
+| [v2.0.14 Windows ISO patcher](https://raw.githubusercontent.com/imbiggy/UnSaGa-Patches/main/hard-patches/Unlimited-SaGa-Patches-and-Mods-v2.0.14-Test.zip) | Patcher, README, compatibility notes, and source. |
 | [PCSX2 PNACH companion v0.9.9.2](https://raw.githubusercontent.com/imbiggy/UnSaGa-Patches/main/soft-patches/Unlimited-SaGa-PNACH-Companion-v0.9.9.2.zip) | Optional soft patches and cheats. See the compatibility notes below. |
 | [Make Guns Fun v7 beta](beta/Make-Guns-Fun/README.md) | Experimental gun crafting and specialist ammunition. |
+
+## v2.0.14 update
+
+- Restores the original adventure reward generator. This fixes misplaced Rusty and Copper Keys in Monster Manor and incorrect Fortuneteller readings caused by empty reward records.
+- Fortuneteller displays the last successful reading beneath the chest's level. Failed rolls clear the reading.
+- Moves patch data out of the adventure nameplate and shop title textures to fix stray pixels.
+- Adds **Magic Tablets – Learned Spell Check** under **Bug Fix**. It clears progress for spells the displayed character already knows. Remove the old **Norff Purify Menu Test** PNACH entry if you used it during testing.
+- **Maharaja Sale Bonus (Beta)** applies a percentage after the shop's bulk-sale bonus. Fashion increases the rate, and the character gets one Maharaja use per completed sale.
+- Adds Roundhouse to elemental-support staves in the magic shop under **Weapons Balance**.
+
+To upgrade, reapply your selection and restart PCSX2. For an affected adventure, load an in-game save from before entering it so the game regenerates the rewards.
 
 ## What's new since v1.2.1
 
@@ -24,7 +35,7 @@ Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa
 - **Scrapyards.** Thaao’s Scrapyard in Vaftom and Biggy’s Boompile in Wanda allow equipment scrapping and armor construction, subject to their existing town restrictions.
 - **Renames.** Marcasite becomes Malachite. All 40 Bestial equipment names use the updated prefixes: Shucho (Carnelian), Koryu (Topaz), Byakko (Opal), Genbu (Jet), and Soryu (Lazuli). The names apply across Dagger, Sword, Axe, Staff, Spear, Armlet, Shield, and Mail. Gun names, balance adjustments, and the Copper Gun chest fix remain selectable.
 
-The v2.0 patcher supports stock NA ISOs and verified earlier patch configurations. The Battle UI checkbox includes Battle Status.
+The patcher supports stock NA ISOs and recognized earlier patch configurations. The Battle UI checkbox includes Battle Status.
 
 ## Hard patches
 
@@ -73,6 +84,6 @@ The companion includes Chronos Delta and optional blacksmith, Growth Panel, Trea
 
 ## Earlier versions
 
-[v1.2.1 patcher archive](hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.1.zip) · [v1.2 patcher archive](hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.zip) · [Public v1.1 release](https://github.com/imbiggy/UnSaGa-Patches/releases/tag/v1.1) · [v1.0.2 PNACH-only pack](https://github.com/imbiggy/UnSaGa-Patches/tree/4b262594f73b4a2f7987bc93f55557ce1f488d28).
+[v2.0 patcher archive](hard-patches/Unlimited-SaGa-Patches-and-Mods-v2.0.zip) · [v1.2.1 patcher archive](hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.1.zip) · [v1.2 patcher archive](hard-patches/Unlimited-SaGa-Patches-and-Mods-v1.2.zip) · [Public v1.1 release](https://github.com/imbiggy/UnSaGa-Patches/releases/tag/v1.1) · [v1.0.2 PNACH-only pack](https://github.com/imbiggy/UnSaGa-Patches/tree/4b262594f73b4a2f7987bc93f55557ce1f488d28).
 
 Fan project by Biggy (`im_biggy`).
