@@ -8,24 +8,27 @@ Biggy’s patches and mods for the North American PS2 release of *Unlimited SaGa
 | [PCSX2 PNACH companion v0.9.9.2](https://raw.githubusercontent.com/imbiggy/UnSaGa-Patches/main/soft-patches/Unlimited-SaGa-PNACH-Companion-v0.9.9.2.zip) | Optional soft patches and cheats. See the compatibility notes below. |
 | [Make Guns Fun v7 beta](beta/Make-Guns-Fun/README.md) | Experimental gun crafting and specialist ammunition. |
 
-## v2.0.14 update
+## What's new since v2.0
 
-- Restores the original adventure reward generator. This fixes misplaced Rusty and Copper Keys in Monster Manor and incorrect Fortuneteller readings caused by empty reward records.
-- Fortuneteller displays the last successful reading beneath the chest's level. Failed rolls clear the reading.
-- Moves patch data out of the adventure nameplate and shop title textures to fix stray pixels.
-- Adds **Magic Tablets – Learned Spell Check** under **Bug Fix**. It clears progress for spells the displayed character already knows. Remove the old **Norff Purify Menu Test** PNACH entry if you used it during testing.
-- **Maharaja Sale Bonus (Beta)** applies a percentage after the shop's bulk-sale bonus. Fashion increases the rate, and the character gets one Maharaja use per completed sale.
-- Adds Roundhouse to elemental-support staves in the magic shop under **Weapons Balance**.
+- **Adventure UI / Weight Indicator** shows the last successful Fortuneteller reading beneath the highlighted chest's level. A failed roll clears that chest's reading.
+- **Tablet Spell Help (Beta)** shows what the highlighted spell does and how far you've progressed toward learning it on the post-battle study screen.
+- **Magic Tablets – Learned Spell Check** clears study progress for spells the displayed character already knows. It runs when you open Magic Tablets and when you switch characters with L1 or R1. Find it under **Bug Fix**.
+- **Maharaja Sale Bonus (Beta)** adds 5% per Maharaja level to cash sales after the shop's bulk-sale bonus. Fashion on the same character counts as one extra level. The sale summary shows the percentage and final payout, and the character earns one Maharaja use per completed sale.
+- **Weapons Balance** gives Roundhouse to the five elemental-support Bestial Staff variants in newly generated magic-shop stock.
+- **Renames** adds the equipment type to Bilqis and Roadster names, such as Bilqis Axe and Roadster Bow. **Helper Text** clarifies Fashion, Parry, Deflect, and Block.
+- The **patcher** groups UI and quality-of-life options on the left, with bug fixes, balances, and mods on the right. The README opens from the main window.
 
-To upgrade, reapply your selection and restart PCSX2. For an affected adventure, load an in-game save from before entering it so the game regenerates the rewards.
+### Upgrading from v2.0
 
-## What's new since v1.2.1
+Close PCSX2 and open your existing patched NA ISO in the new patcher. Review the detected options, check any new features you want, and click **Apply Selection**. Restart PCSX2 and load a regular in-game memory card save.
+
+## v2.0 highlights
 
 - **Weapons Balance** groups the Bilqis and Roadster adjustments with revised Sword and Staff crafting abilities. Staff Block reaches a 36% base rate with the option enabled.
 - **Helper Text** rewrites all 232 named player Art descriptions and updates equipment ability and Growth Panel help. In Adventure **Status → Ability Help**, use **L2/R2** to reach the Party and Enemy Status Effects pages.
 - With **Battle UI** and **Helper Text** checked, Battle Action Help and the ally-target preview show the updated spell descriptions. The compact Battle Status view lists individual stat changes, such as `ST-` and `FI+`. An ellipsis indicates more entries in the full Status page.
 - The patcher includes the equipment-screen compatibility fix for **Make Guns Fun v7**.
-- v2.0 uses the same ISO changes as v1.4.6. The patcher recognizes all 256 current configurations, so an ISO already patched with v1.4.6 is ready to play.
+- v2.0 uses the same ISO changes as v1.4.6. The v2.0 patcher recognized the 256 v1.4.6 configurations.
 
 ## Included features
 
@@ -51,6 +54,9 @@ The patcher supports stock NA ISOs and recognized earlier patch configurations. 
 | **Weapons Balance** | Bilqis and Roadster weapon power, Sword and Staff ability templates, and the Staff Block rate. |
 | **Character Balance** | Pharr’s starting maximum LP and Mordeus’s combat body weight. |
 | **Helper Text** | Rewritten Art, equipment ability, and Growth Panel help, plus the two Status Effects pages. |
+| **Tablet Spell Help (Beta)** | Spell effects and numeric progress during post-battle tablet study. |
+| **Magic Tablets – Learned Spell Check** | Refreshes progress for spells the displayed character already knows. |
+| **Maharaja Sale Bonus (Beta)** | Shows and applies a cash sale bonus based on Maharaja and Fashion. |
 | **Copper Gun Drops** | Restores Copper Guns with Shoot and 40 durability to newly generated field chests. |
 | **Renames** | Updates item, equipment, gun, and menu names. |
 | **Scrapyards (Vaftom / Wanda)** | Adds one workshop in each town. |
